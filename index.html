@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pozivnica · Prvi rođendan i krštenje</title>
+  <meta name="description" content="Pozivnica za prvi rođendan i krštenje — program, odbrojavanje i potvrda dolaska.">
+  <!-- Privatna pozivnica: ne indeksirati u pretraživačima. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#FBF8F2">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pozivnica · Prvi rođendan i krštenje">
+  <meta property="og:description" content="Sa radošću vas pozivamo na prvi rođendan i krštenje.">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="icon" href="assets/illustrations/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#program">Preskoči na program</a>
+
+  <!-- ===== SVG ornamenti (jedan izvor, višekratna upotreba) ===== -->
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-sparkle" viewBox="0 0 24 24">
+      <path d="M12 0c.7 6.6 4.8 10.8 12 12-7.2 1.2-11.3 5.4-12 12-.7-6.6-4.8-10.8-12-12C7.2 10.8 11.3 6.6 12 0Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-cloud" viewBox="0 0 120 48">
+      <path d="M17 46C6.5 46 .5 39 3.5 31.5 6 25.5 12.5 23 19 24.5 20 13.5 30 6 41 8.5 47 .8 61-.8 70 6.5c7.5-5 21-3 25 8 12-1 22 6.5 21 16.5-.8 9-8.5 15-17.5 15Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-cross" viewBox="0 0 24 34">
+      <path d="M12 1.5v31M4.5 11h15" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+      <circle cx="12" cy="11" r="2.2" fill="none" stroke="currentColor" stroke-width="1"/>
+    </symbol>
+    <symbol id="i-sprig" viewBox="0 0 84 22">
+      <path d="M2 13.5C22 9 50 8.5 82 11" fill="none" stroke="currentColor" stroke-width=".9" stroke-linecap="round"/>
+      <g fill="currentColor">
+        <path d="M14 11.6c2-4.4 6.6-5.8 9.6-5-1.6 3.6-5.4 5.6-9.6 5Z"/>
+        <path d="M20 10.8c3.4 2.8 4.2 6.8 3 9.4-3-1.8-4-5.4-3-9.4Z"/>
+        <path d="M32 9.9c2.6-4 7.4-4.8 10.2-3.6-2 3.4-6 5-10.2 3.6Z"/>
+        <path d="M39 9.6c3 3.2 3.4 7.2 2 9.6-2.8-2.2-3.4-5.8-2-9.6Z"/>
+        <path d="M51 9.5c2.8-3.6 7.4-4 10-2.6-2.2 3.2-6.2 4.4-10 2.6Z"/>
+        <path d="M58 9.8c2.8 3.4 3 7.2 1.4 9.4-2.6-2.4-3-6-1.4-9.4Z"/>
+        <path d="M68 10.1c2.6-3 6.6-3.2 8.8-1.8-2 2.8-5.6 3.6-8.8 1.8Z"/>
+      </g>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M12 4v15m-6-6 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+      <circle cx="12" cy="9.8" r="2.2" fill="none" stroke="currentColor" stroke-width="1.3"/>
+    </symbol>
+  </svg>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero__sky" aria-hidden="true">
+        <svg class="cloud cloud--a"><use href="#i-cloud"/></svg>
+        <svg class="cloud cloud--b"><use href="#i-cloud"/></svg>
+        <svg class="spark spark--1"><use href="#i-sparkle"/></svg>
+        <svg class="spark spark--2"><use href="#i-sparkle"/></svg>
+        <svg class="spark spark--3"><use href="#i-sparkle"/></svg>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow load" style="--d:0" data-bind="hero.intro">Sa radošću vas pozivamo</p>
+
+        <div class="arch load" style="--d:1">
+          <div class="arch__window" aria-hidden="true">
+            <svg class="cloud cloud--in-a"><use href="#i-cloud"/></svg>
+            <svg class="cloud cloud--in-b"><use href="#i-cloud"/></svg>
+            <svg class="spark spark--in-1"><use href="#i-sparkle"/></svg>
+            <svg class="spark spark--in-2"><use href="#i-sparkle"/></svg>
+            <svg class="spark spark--in-3"><use href="#i-sparkle"/></svg>
+            <svg class="spark spark--in-4"><use href="#i-sparkle"/></svg>
+            <svg class="arch__cross"><use href="#i-cross"/></svg>
+          </div>
+
+          <div class="arch__body">
+            <p class="occasion" data-bind="hero.occasion">na prvi rođendan i krštenje</p>
+            <h1 class="hero__name" id="hero-name" data-bind="child.nameGenitive">Balše Lalovića</h1>
+
+            <div class="divider" aria-hidden="true">
+              <svg class="divider__sprig"><use href="#i-sprig"/></svg>
+              <svg class="divider__star"><use href="#i-sparkle"/></svg>
+              <svg class="divider__sprig divider__sprig--r"><use href="#i-sprig"/></svg>
+            </div>
+
+            <p class="hero__date">
+              <span class="hero__weekday" data-bind="date.weekday"></span>
+              <time class="hero__day" data-bind="date.long" data-datetime="event.start"></time>
+            </p>
+          </div>
+        </div>
+
+        <p class="hero__message load" style="--d:2" data-bind="hero.message"></p>
+
+        <a class="btn btn--ghost load" style="--d:3" href="#odbrojavanje">
+          <span data-bind="hero.cta">Pogledajte detalje</span>
+          <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= ODBROJAVANJE ================= -->
+    <section class="countdown section" id="odbrojavanje" aria-labelledby="countdown-title">
+      <div class="countdown__deco" aria-hidden="true">
+        <svg class="spark spark--c1"><use href="#i-sparkle"/></svg>
+        <svg class="spark spark--c2"><use href="#i-sparkle"/></svg>
+        <svg class="cloud cloud--c"><use href="#i-cloud"/></svg>
+      </div>
+
+      <div class="container">
+        <h2 class="section-title reveal" id="countdown-title" data-bind="countdown.title">Do velikog dana</h2>
+
+        <div class="timer reveal" style="--d:1" role="timer" aria-live="off" data-countdown>
+          <div class="timer__unit">
+            <span class="timer__value" data-unit="days">00</span>
+            <span class="timer__label" data-label="days">dana</span>
+          </div>
+          <div class="timer__unit">
+            <span class="timer__value" data-unit="hours">00</span>
+            <span class="timer__label" data-label="hours">sati</span>
+          </div>
+          <div class="timer__unit">
+            <span class="timer__value" data-unit="minutes">00</span>
+            <span class="timer__label" data-label="minutes">minuta</span>
+          </div>
+          <div class="timer__unit">
+            <span class="timer__value" data-unit="seconds">00</span>
+            <span class="timer__label" data-label="seconds">sekundi</span>
+          </div>
+        </div>
+        <p class="timer__done" data-countdown-done hidden></p>
+
+        <p class="countdown__meta reveal" style="--d:2">
+          <span data-bind="date.full"></span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= PROGRAM ================= -->
+    <section class="programme section" id="program" aria-labelledby="programme-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Pridružite nam se</p>
+          <h2 class="section-title" id="programme-title">Gdje i kada</h2>
+        </header>
+
+        <ol class="timeline" data-programme>
+          <!-- Popunjava js/main.js iz config.js -->
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= RSVP ================= -->
+    <section class="rsvp section" id="potvrda" aria-labelledby="rsvp-title">
+      <div class="container container--narrow">
+        <div class="reply reveal">
+          <header class="section-head">
+            <svg class="reply__star" aria-hidden="true"><use href="#i-sparkle"/></svg>
+            <h2 class="section-title" id="rsvp-title" data-bind="rsvp.title">Potvrda dolaska</h2>
+            <p class="section-lead" data-rsvp-deadline></p>
+          </header>
+
+          <form class="form" id="rsvp-form" novalidate>
+            <div class="field">
+              <label class="field__label" for="rsvp-name">Ime i prezime</label>
+              <input class="field__input" id="rsvp-name" name="name" type="text"
+                     autocomplete="name" maxlength="80" required
+                     aria-describedby="rsvp-name-error">
+              <p class="field__error" id="rsvp-name-error" aria-live="polite"></p>
+            </div>
+
+            <fieldset class="field field--choice">
+              <legend class="field__label">Da li dolazite?</legend>
+              <div class="choice" role="radiogroup" aria-describedby="rsvp-attending-error">
+                <label class="choice__option">
+                  <input type="radio" name="attending" value="yes" required>
+                  <span class="choice__face">
+                    <svg class="choice__icon" aria-hidden="true"><use href="#i-sparkle"/></svg>
+                    Dolazim
+                  </span>
+                </label>
+                <label class="choice__option">
+                  <input type="radio" name="attending" value="no">
+                  <span class="choice__face">Ne mogu doći</span>
+                </label>
+              </div>
+              <p class="field__error" id="rsvp-attending-error" aria-live="polite"></p>
+            </fieldset>
+
+            <div class="field field--guests" data-guests-field>
+              <label class="field__label" for="rsvp-guests">Broj osoba <span class="field__hint">(uključujući vas)</span></label>
+              <div class="stepper">
+                <button type="button" class="stepper__btn" data-step="-1" aria-label="Smanji broj osoba">&minus;</button>
+                <input class="stepper__input" id="rsvp-guests" name="guests" type="number"
+                       inputmode="numeric" min="1" max="10" value="1"
+                       aria-describedby="rsvp-guests-error">
+                <button type="button" class="stepper__btn" data-step="1" aria-label="Povećaj broj osoba">+</button>
+              </div>
+              <p class="field__error" id="rsvp-guests-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="rsvp-message">Poruka <span class="field__hint">(nije obavezno)</span></label>
+              <textarea class="field__input field__input--area" id="rsvp-message" name="message"
+                        rows="3" maxlength="500"></textarea>
+            </div>
+
+            <!-- Zamka za spam botove; ljudi je ne vide. -->
+            <div class="hp" aria-hidden="true">
+              <label for="rsvp-company">Ne popunjavati</label>
+              <input id="rsvp-company" name="company" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <p class="form__error" data-form-error role="alert" hidden></p>
+
+            <button class="btn btn--solid form__submit" type="submit">
+              <span class="btn__text">Pošalji odgovor</span>
+            </button>
+          </form>
+
+          <div class="success" data-rsvp-success hidden tabindex="-1">
+            <svg class="success__star" aria-hidden="true"><use href="#i-sparkle"/></svg>
+            <h3 class="success__title" data-success-title>Hvala vam!</h3>
+            <p class="success__text" data-success-text></p>
+            <p class="success__note" data-success-note hidden></p>
+            <button type="button" class="link-btn" data-rsvp-edit>Izmijeni odgovor</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ZAVRŠETAK ================= -->
+    <section class="closing section" aria-labelledby="closing-name">
+      <div class="closing__sky" aria-hidden="true">
+        <svg class="cloud cloud--d"><use href="#i-cloud"/></svg>
+        <svg class="cloud cloud--e"><use href="#i-cloud"/></svg>
+        <svg class="spark spark--d1"><use href="#i-sparkle"/></svg>
+        <svg class="spark spark--d2"><use href="#i-sparkle"/></svg>
+        <svg class="spark spark--d3"><use href="#i-sparkle"/></svg>
+      </div>
+
+      <div class="container">
+        <div class="closing__arch reveal">
+          <svg class="closing__cross" aria-hidden="true"><use href="#i-cross"/></svg>
+          <p class="closing__message" data-bind="closing.message"></p>
+          <p class="closing__name" id="closing-name" data-bind="child.name">Balša</p>
+          <div class="divider divider--small" aria-hidden="true">
+            <svg class="divider__sprig"><use href="#i-sprig"/></svg>
+            <svg class="divider__star"><use href="#i-sparkle"/></svg>
+            <svg class="divider__sprig divider__sprig--r"><use href="#i-sprig"/></svg>
+          </div>
+          <p class="closing__date" data-bind="date.short"></p>
+          <p class="closing__blessing" data-bind="closing.blessing"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>S ljubavlju, <span data-bind="parents"></span></p>
+  </footer>
+
+  <p class="draft-badge" data-draft-badge hidden>Nacrt · probni podaci</p>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/countdown.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/rsvp.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
