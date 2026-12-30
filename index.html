@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Позивница · Први рођендан и крштење</title>
-  <meta name="description" content="Позивница за први рођендан и крштење — мјесто, вријеме и потврда доласка.">
+  <meta name="description" content="Позивница за први рођендан и крштење — мјесто и вријеме.">
   <!-- Privatna pozivnica: ne indeksirati u pretraživačima. -->
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#FBF8F2">
@@ -19,7 +19,7 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Илустрована позивница: лук са небом и облацима, натпис Први рођендан и крштење, 20. фебруар 2027.">
+  <meta property="og:image:alt" content="Илустрована позивница: лук са небом и облацима, натпис Први рођендан и крштење, 28. фебруар 2027.">
   <meta name="twitter:card" content="summary_large_image">
   <script>document.documentElement.classList.add("js");</script>
   <link rel="icon" href="assets/illustrations/favicon.svg" type="image/svg+xml">
@@ -167,85 +167,6 @@
       </div>
     </section>
 
-    <!-- ================= RSVP ================= -->
-    <section class="rsvp section" id="potvrda" aria-labelledby="rsvp-title">
-      <div class="container container--narrow">
-        <div class="reply reveal">
-          <header class="section-head">
-            <svg class="reply__star" aria-hidden="true"><use href="#i-sparkle"/></svg>
-            <h2 class="section-title" id="rsvp-title" data-bind="rsvp.title">Потврда доласка</h2>
-            <p class="section-lead" data-rsvp-deadline></p>
-          </header>
-
-          <form class="form" id="rsvp-form" novalidate>
-            <div class="field">
-              <label class="field__label" for="rsvp-name">Име и презиме</label>
-              <input class="field__input" id="rsvp-name" name="name" type="text"
-                     autocomplete="name" maxlength="80" required
-                     aria-describedby="rsvp-name-error">
-              <p class="field__error" id="rsvp-name-error" aria-live="polite"></p>
-            </div>
-
-            <fieldset class="field field--choice">
-              <legend class="field__label">Да ли долазите?</legend>
-              <div class="choice" role="radiogroup" aria-describedby="rsvp-attending-error">
-                <label class="choice__option">
-                  <input type="radio" name="attending" value="yes" required>
-                  <span class="choice__face">
-                    <svg class="choice__icon" aria-hidden="true"><use href="#i-sparkle"/></svg>
-                    Долазим
-                  </span>
-                </label>
-                <label class="choice__option">
-                  <input type="radio" name="attending" value="no">
-                  <span class="choice__face">Не могу доћи</span>
-                </label>
-              </div>
-              <p class="field__error" id="rsvp-attending-error" aria-live="polite"></p>
-            </fieldset>
-
-            <div class="field field--guests" data-guests-field>
-              <label class="field__label" for="rsvp-guests">Број особа <span class="field__hint">(укључујући вас)</span></label>
-              <div class="stepper">
-                <button type="button" class="stepper__btn" data-step="-1" aria-label="Смањи број особа">&minus;</button>
-                <input class="stepper__input" id="rsvp-guests" name="guests" type="number"
-                       inputmode="numeric" min="1" max="10" value="1"
-                       aria-describedby="rsvp-guests-error">
-                <button type="button" class="stepper__btn" data-step="1" aria-label="Повећај број особа">+</button>
-              </div>
-              <p class="field__error" id="rsvp-guests-error" aria-live="polite"></p>
-            </div>
-
-            <div class="field">
-              <label class="field__label" for="rsvp-message">Порука <span class="field__hint">(није обавезно)</span></label>
-              <textarea class="field__input field__input--area" id="rsvp-message" name="message"
-                        rows="3" maxlength="500"></textarea>
-            </div>
-
-            <!-- Zamka za spam botove; ljudi je ne vide. -->
-            <div class="hp" aria-hidden="true">
-              <label for="rsvp-company">Не попуњавати</label>
-              <input id="rsvp-company" name="company" type="text" tabindex="-1" autocomplete="off">
-            </div>
-
-            <p class="form__error" data-form-error role="alert" hidden></p>
-
-            <button class="btn btn--solid form__submit" type="submit">
-              <span class="btn__text">Пошаљи одговор</span>
-            </button>
-          </form>
-
-          <div class="success" data-rsvp-success hidden tabindex="-1">
-            <svg class="success__star" aria-hidden="true"><use href="#i-sparkle"/></svg>
-            <h3 class="success__title" data-success-title>Хвала вам!</h3>
-            <p class="success__text" data-success-text></p>
-            <p class="success__note" data-success-note hidden></p>
-            <button type="button" class="link-btn" data-rsvp-edit>Измијени одговор</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ================= ZAVRŠETAK ================= -->
     <section class="closing section" aria-labelledby="closing-name">
       <div class="closing__sky" aria-hidden="true">
@@ -282,7 +203,6 @@
   <script src="js/config.js" defer></script>
   <script src="js/countdown.js" defer></script>
   <script src="js/animations.js" defer></script>
-  <script src="js/rsvp.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>

@@ -572,260 +572,13 @@ a { color: inherit; }
 .timeline__link svg { width: .6rem; height: .6rem; }
 
 /* ==========================================================
-   RSVP — kartica za odgovor
-   ========================================================== */
-.rsvp {
-  background: var(--beige) var(--paper-grain);
-}
-
-.reply {
-  position: relative;
-  padding: 2.75rem 1.35rem 2.5rem;
-  background: var(--ivory) var(--paper-grain);
-  border: 1px solid var(--gold-soft);
-}
-.reply::before {
-  content: "";
-  position: absolute;
-  inset: 5px;
-  border: 1px solid rgba(179, 148, 97, .3);
-  pointer-events: none;
-}
-.reply .section-head { margin-bottom: 2.25rem; }
-.reply__star {
-  width: .9rem;
-  height: .9rem;
-  margin: 0 auto 1rem;
-  color: var(--gold);
-}
-
-.form { display: grid; gap: 1.6rem; }
-
-.field { margin: 0; padding: 0; border: 0; min-width: 0; }
-
-.field__label {
-  display: block;
-  margin-bottom: .35rem;
-  padding: 0;
-  font-size: .72rem;
-  font-weight: 500;
-  letter-spacing: .18em;
-  text-transform: uppercase;
-  color: var(--ink-soft);
-}
-.field__hint {
-  letter-spacing: .04em;
-  text-transform: none;
-  font-weight: 400;
-  color: var(--ink-faint);
-}
-
-.field__input {
-  display: block;
-  width: 100%;
-  padding: .55rem 0 .6rem;
-  border: 0;
-  border-bottom: 1px solid var(--beige-deep);
-  border-radius: 0;
-  background: transparent;
-  font-family: var(--serif);
-  font-size: 1.3rem;
-  line-height: 1.35;
-  color: var(--ink);
-  transition: border-color .3s var(--ease);
-  -webkit-appearance: none;
-  appearance: none;
-}
-.field__input:hover { border-bottom-color: var(--gold-soft); }
-.field__input:focus {
-  outline: none;
-  border-bottom-color: var(--gold);
-  box-shadow: 0 1px 0 0 var(--gold);
-}
-.field__input--area {
-  resize: vertical;
-  min-height: 5.5rem;
-  font-size: 1.15rem;
-}
-.field__input[aria-invalid="true"] { border-bottom-color: var(--error); }
-
-.field__error {
-  min-height: 0;
-  margin-top: .35rem;
-  font-size: .82rem;
-  color: var(--error);
-}
-.field__error:empty { display: none; }
-
-/* Izbor dolaska */
-.choice {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: .6rem;
-  margin-top: .4rem;
-}
-.choice__option { position: relative; display: block; cursor: pointer; }
-.choice__option input {
-  position: absolute;
-  opacity: 0;
-  inset: 0;
-  margin: 0;
-  cursor: pointer;
-}
-.choice__face {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: .45rem;
-  min-height: 3.25rem;
-  padding: .6rem .5rem;
-  border: 1px solid var(--beige-deep);
-  border-radius: 999px;
-  font-family: var(--serif);
-  font-size: 1.15rem;
-  font-weight: 500;
-  line-height: 1.1;
-  text-align: center;
-  color: var(--ink-soft);
-  transition: background-color .3s var(--ease), border-color .3s var(--ease), color .3s var(--ease);
-}
-.choice__icon {
-  width: .7rem;
-  height: .7rem;
-  color: var(--gold);
-  transition: transform .5s var(--ease), color .3s var(--ease);
-}
-.choice__option:hover .choice__face { border-color: var(--gold-soft); color: var(--ink); }
-.choice__option input:checked + .choice__face {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--ivory);
-}
-.choice__option input:checked + .choice__face .choice__icon {
-  color: var(--gold-soft);
-  transform: rotate(90deg) scale(1.15);
-}
-.choice__option input:focus-visible + .choice__face {
-  outline: 1.5px solid var(--gold-text);
-  outline-offset: 3px;
-}
-.field--choice[data-invalid] .choice__face { border-color: rgba(163, 71, 58, .55); }
-
-/* Broj osoba */
-.field--guests { transition: opacity .35s var(--ease); }
-.field--guests[aria-disabled="true"] { opacity: .4; }
-
-.stepper {
-  display: flex;
-  align-items: center;
-  gap: .25rem;
-  margin-top: .3rem;
-}
-.stepper__btn {
-  flex: none;
-  display: grid;
-  place-items: center;
-  width: 2.9rem;
-  height: 2.9rem;
-  padding: 0;
-  border: 1px solid var(--beige-deep);
-  border-radius: 50%;
-  background: transparent;
-  font-family: var(--serif);
-  font-size: 1.4rem;
-  line-height: 1;
-  color: var(--ink);
-  cursor: pointer;
-  transition: border-color .3s var(--ease), background-color .3s var(--ease);
-  -webkit-tap-highlight-color: transparent;
-}
-.stepper__btn:hover:not(:disabled) { border-color: var(--gold); }
-.stepper__btn:active:not(:disabled) { background: var(--beige); }
-.stepper__btn:disabled { opacity: .35; cursor: default; }
-.stepper__input {
-  width: 4rem;
-  padding: .2rem 0;
-  border: 0;
-  background: transparent;
-  text-align: center;
-  font-family: var(--serif);
-  font-size: 1.9rem;
-  font-variant-numeric: lining-nums;
-  -moz-appearance: textfield;
-  appearance: textfield;
-}
-.stepper__input::-webkit-outer-spin-button,
-.stepper__input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-.stepper__input:focus { outline: none; box-shadow: 0 1px 0 0 var(--gold); }
-
-.hp {
-  position: absolute !important;
-  left: -9999px;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-}
-
-.form__error {
-  padding: .75rem 1rem;
-  border-left: 2px solid var(--error);
-  background: rgba(163, 71, 58, .06);
-  font-size: .9rem;
-  color: var(--error);
-}
-.form__submit { width: 100%; margin-top: .4rem; }
-
-/* Uspjeh */
-.success {
-  text-align: center;
-  padding: .5rem 0;
-}
-.success:focus { outline: none; }
-.success__star {
-  width: 1.6rem;
-  height: 1.6rem;
-  margin: 0 auto 1.25rem;
-  color: var(--gold);
-}
-.success:not([hidden]) .success__star { animation: star-in 1s var(--ease) both; }
-.success__title {
-  font-family: var(--serif);
-  font-style: italic;
-  font-weight: 400;
-  font-size: 2.3rem;
-  line-height: 1.1;
-}
-.success__text {
-  max-width: 22rem;
-  margin: .9rem auto 0;
-  font-family: var(--serif);
-  font-size: 1.2rem;
-  line-height: 1.5;
-  color: var(--ink-soft);
-}
-.success__note {
-  max-width: 22rem;
-  margin: 1.25rem auto 0;
-  padding-top: 1rem;
-  border-top: 1px solid var(--beige-deep);
-  font-size: .8rem;
-  color: var(--ink-faint);
-}
-.success .link-btn { margin-top: 1.5rem; }
-
-@keyframes star-in {
-  from { opacity: 0; transform: scale(.3) rotate(-90deg); }
-  to   { opacity: 1; transform: none; }
-}
-
-/* ==========================================================
    ZAVRŠETAK
    ========================================================== */
 .closing {
   overflow: hidden;
   text-align: center;
   background:
-    linear-gradient(180deg, var(--beige) 0%, var(--powder) 38%, var(--powder-mid) 100%);
+    linear-gradient(180deg, var(--ivory) 0%, var(--powder) 38%, var(--powder-mid) 100%);
   padding-bottom: calc(var(--section-y) * .8);
 }
 .closing__sky { position: absolute; inset: 0; pointer-events: none; }
@@ -1003,7 +756,6 @@ a { color: inherit; }
   .card { padding: 2rem 1rem 1.75rem; }
   .arch__body { padding-left: .2rem; padding-right: .2rem; }
   .timer__label { font-size: .58rem; letter-spacing: .14em; }
-  .choice { grid-template-columns: 1fr; }
 }
 
 /* Tableti i dalje: kartica „leži“ na stolu */
@@ -1032,8 +784,6 @@ a { color: inherit; }
   .card::before { inset: 7px; }
 
   .arch { width: 22rem; }
-
-  .reply { padding: 3.5rem 3rem 3rem; }
 }
 
 /* Desktop: program u dvije kolone */

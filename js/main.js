@@ -1,6 +1,6 @@
 /**
  * Ulazna tačka: puni stranicu podacima iz config.js
- * i pokreće module (odbrojavanje, animacije, RSVP).
+ * i pokreće module (odbrojavanje, animacije).
  */
 (function () {
   "use strict";
@@ -114,7 +114,7 @@
 
       li.appendChild(el("h3", "event__title", item.title));
       li.appendChild(el("p", "event__place", item.place));
-      li.appendChild(el("address", "event__address", item.address));
+      if (item.address) li.appendChild(el("address", "event__address", item.address));
 
       if (item.mapUrl) {
         var a = el("a", "event__map link-btn");
@@ -148,7 +148,6 @@
       hero: config.hero,
       child: config.child,
       countdown: config.countdown,
-      rsvp: config.rsvp,
       closing: config.closing,
       parents: config.parents,
       date: {
@@ -161,11 +160,6 @@
 
     var dateEl = document.querySelector("[data-datetime]");
     if (dateEl && date.iso) dateEl.setAttribute("datetime", date.iso);
-
-    var deadline = document.querySelector("[data-rsvp-deadline]");
-    if (deadline && config.rsvp && config.rsvp.deadline) {
-      deadline.textContent = "Молимо вас да нам одговорите до " + config.rsvp.deadline + ".";
-    }
 
     document.querySelectorAll("[data-draft-badge]").forEach(function (b) {
       b.hidden = !config.draft;
@@ -184,14 +178,6 @@
           finished: config.countdown.finishedMessage,
         },
         animate: !(Invite.Animations && Invite.Animations.prefersReducedMotion()),
-      });
-    }
-
-    if (Invite.RSVP) {
-      Invite.RSVP.init({
-        form: document.getElementById("rsvp-form"),
-        success: document.querySelector("[data-rsvp-success]"),
-        settings: config.rsvp,
       });
     }
 

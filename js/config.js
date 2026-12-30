@@ -31,11 +31,11 @@ window.INVITE_CONFIG = {
      * Početak. ISO format sa vremenskom zonom,
      * da odbrojavanje bude tačno bez obzira gdje se gost nalazi.
      * +01:00 = zimsko vrijeme (CET); ljeti bi bilo +02:00.
-     * Vrijeme (13:00) je privremeno — mora biti isto kao vrijeme proslave.
+     * Mora biti isto kao vrijeme prvog dijela programa (krštenje, 15:00).
      */
-    start: "2027-02-20T13:00:00+01:00",
+    start: "2027-02-28T15:00:00+01:00",
     /** Okvirni kraj — koristi se za poruku nakon slavlja. */
-    end: "2027-02-20T18:00:00+01:00", // PLACEHOLDER (vrijeme)
+    end: "2027-02-28T23:59:00+01:00",
   },
 
   hero: {
@@ -59,34 +59,26 @@ window.INVITE_CONFIG = {
    */
   programme: [
     {
+      id: "krstenje",
+      icon: "cross",
+      title: "Свето крштење",
+      place: "Црква Светог Василија Острошког",
+      /** Prazno = adresa se ne prikazuje. */
+      address: "",
+      time: "15:00",
+      mapUrl: "https://www.google.com/maps/place/data=!4m2!3m1!1s0x4758c9be3c3421cb:0x131c2563fbda8953",
+    },
+    {
       id: "proslava",
       icon: "sparkle",
       title: "Прослава",
       place: "Филипово огњиште", // TEST lokacija
       address: "Војводе Радомира Путника 73, Источно Сарајево", // TEST lokacija
-      time: "13:00", // PLACEHOLDER — uskladiti sa event.start
+      time: "19:00",
       /** Link sa Google Maps (Podijeli → Kopiraj link). Prazno = „Мапа ускоро“. */
       mapUrl: "https://www.google.com/maps/place/restoran+filipovo+ognjiste/data=!4m2!3m1!1s0x4758c9bb13038f49:0xef217dfe9364f397",
     },
   ],
-
-  rsvp: {
-    title: "Потврда доласка",
-    /** Tekst roka, npr. "1. фебруара". Prazno = rečenica o roku se ne prikazuje. */
-    deadline: "[датум]", // PLACEHOLDER
-    maxGuests: 10,
-
-    /**
-     * Gdje se šalju odgovori:
-     *  - "demo"     : nema servera — odgovor se NE čuva ni ne šalje
-     *                 (gostu se to jasno kaže u poruci zahvalnosti).
-     *  - "endpoint" : POST JSON na `endpoint` (npr. Supabase REST,
-     *                 Formspree, vlastiti server).
-     */
-    provider: "demo",
-    endpoint: "",
-    headers: {},
-  },
 
   closing: {
     message: "Хвала вам што ћете овај дан учинити још љепшим.",
