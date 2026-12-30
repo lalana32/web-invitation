@@ -43,6 +43,37 @@
     };
   }
 
+  /**
+   * Flip-clock: stara vrijednost se preklopi i padne, nova se spusti na mjesto.
+   * Izgled: .flip__cur / .flip__old u css/styles.css.
+   */
+  function flip(el, text) {
+    var cur = el.querySelector(".flip__cur");
+    if (!cur) {
+      cur = document.createElement("span");
+      cur.className = "flip__cur";
+      cur.textContent = el.textContent;
+      el.textContent = "";
+      el.appendChild(cur);
+    }
+    var stale = el.querySelector(".flip__old");
+    if (stale) stale.remove();
+
+    var old = document.createElement("span");
+    old.className = "flip__old";
+    old.setAttribute("aria-hidden", "true");
+    old.textContent = cur.textContent;
+    el.appendChild(old);
+    var drop = function () { if (old.parentNode) old.remove(); };
+    old.addEventListener("animationend", drop);
+    setTimeout(drop, 900); // osigurač ako animacija ne krene (tab u pozadini)
+
+    cur.textContent = text;
+    cur.classList.remove("is-in");
+    void cur.offsetWidth; // restart animacije
+    cur.classList.add("is-in");
+  }
+
   function init(options) {
     var root = options.root;
     var doneEl = options.doneEl;
@@ -89,14 +120,11 @@
         var v = parts[u];
         if (last[u] === v) return;
         var el = valueEls[u];
-        el.textContent = u === "days" ? String(v) : pad(v);
+        var text = u === "days" ? String(v) : pad(v);
+        // Flip animacija samo za vrijednost koja se promijenila
+        if (animate && last[u] !== undefined) flip(el, text);
+        else el.textContent = text;
         labelEls[u].textContent = plural(v, FORMS[u]);
-        // Blaga animacija samo za vrijednost koja se promijenila
-        if (animate && last[u] !== undefined) {
-          el.classList.remove("is-ticking");
-          void el.offsetWidth; // restart animacije
-          el.classList.add("is-ticking");
-        }
         last[u] = v;
       });
 

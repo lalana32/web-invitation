@@ -83,11 +83,11 @@
     <!-- ================= HERO ================= -->
     <section class="hero" aria-labelledby="hero-name">
       <div class="hero__sky" aria-hidden="true">
-        <svg class="cloud cloud--a"><use href="#i-cloud"/></svg>
-        <svg class="cloud cloud--b"><use href="#i-cloud"/></svg>
-        <svg class="spark spark--1"><use href="#i-sparkle"/></svg>
-        <svg class="spark spark--2"><use href="#i-sparkle"/></svg>
-        <svg class="spark spark--3"><use href="#i-sparkle"/></svg>
+        <svg class="cloud cloud--a" data-parallax=".35" data-depth="10"><use href="#i-cloud"/></svg>
+        <svg class="cloud cloud--b" data-parallax=".22" data-depth="6"><use href="#i-cloud"/></svg>
+        <svg class="spark spark--1" data-parallax=".5" data-depth="18"><use href="#i-sparkle"/></svg>
+        <svg class="spark spark--2" data-parallax=".6" data-depth="14"><use href="#i-sparkle"/></svg>
+        <svg class="spark spark--3" data-parallax=".45" data-depth="12"><use href="#i-sparkle"/></svg>
       </div>
 
       <div class="card">
@@ -95,12 +95,12 @@
 
         <div class="arch load" style="--d:1">
           <div class="arch__window" aria-hidden="true">
-            <svg class="cloud cloud--in-a"><use href="#i-cloud"/></svg>
-            <svg class="cloud cloud--in-b"><use href="#i-cloud"/></svg>
-            <svg class="spark spark--in-1"><use href="#i-sparkle"/></svg>
-            <svg class="spark spark--in-2"><use href="#i-sparkle"/></svg>
-            <svg class="spark spark--in-3"><use href="#i-sparkle"/></svg>
-            <svg class="spark spark--in-4"><use href="#i-sparkle"/></svg>
+            <svg class="cloud cloud--in-a" data-parallax=".06" data-depth="5"><use href="#i-cloud"/></svg>
+            <svg class="cloud cloud--in-b" data-parallax=".1" data-depth="8"><use href="#i-cloud"/></svg>
+            <svg class="spark spark--in-1" data-depth="7"><use href="#i-sparkle"/></svg>
+            <svg class="spark spark--in-2" data-depth="10"><use href="#i-sparkle"/></svg>
+            <svg class="spark spark--in-3" data-depth="5"><use href="#i-sparkle"/></svg>
+            <svg class="spark spark--in-4" data-depth="8"><use href="#i-sparkle"/></svg>
             <svg class="arch__cross"><use href="#i-cross"/></svg>
           </div>
 
@@ -133,9 +133,9 @@
     <!-- ================= ODBROJAVANJE ================= -->
     <section class="countdown section" id="odbrojavanje" aria-labelledby="countdown-title">
       <div class="countdown__deco" aria-hidden="true">
-        <svg class="spark spark--c1"><use href="#i-sparkle"/></svg>
-        <svg class="spark spark--c2"><use href="#i-sparkle"/></svg>
-        <svg class="cloud cloud--c"><use href="#i-cloud"/></svg>
+        <svg class="spark spark--c1" data-parallax="-.25" data-depth="12"><use href="#i-sparkle"/></svg>
+        <svg class="spark spark--c2" data-parallax="-.35" data-depth="9"><use href="#i-sparkle"/></svg>
+        <svg class="cloud cloud--c" data-parallax="-.18" data-depth="6"><use href="#i-cloud"/></svg>
       </div>
 
       <div class="container">
@@ -184,15 +184,16 @@
     <!-- ================= ZAVRŠETAK ================= -->
     <section class="closing section" aria-labelledby="closing-name">
       <div class="closing__sky" aria-hidden="true">
-        <svg class="cloud cloud--d"><use href="#i-cloud"/></svg>
-        <svg class="cloud cloud--e"><use href="#i-cloud"/></svg>
-        <svg class="spark spark--d1"><use href="#i-sparkle"/></svg>
-        <svg class="spark spark--d2"><use href="#i-sparkle"/></svg>
-        <svg class="spark spark--d3"><use href="#i-sparkle"/></svg>
+        <svg class="cloud cloud--d" data-parallax=".2" data-depth="8"><use href="#i-cloud"/></svg>
+        <svg class="cloud cloud--e" data-parallax="-.15" data-depth="6"><use href="#i-cloud"/></svg>
+        <svg class="spark spark--d1" data-parallax=".3" data-depth="14"><use href="#i-sparkle"/></svg>
+        <svg class="spark spark--d2" data-parallax=".4" data-depth="10"><use href="#i-sparkle"/></svg>
+        <svg class="spark spark--d3" data-parallax=".25" data-depth="12"><use href="#i-sparkle"/></svg>
       </div>
 
       <div class="container">
         <div class="closing__arch reveal">
+          <span class="closing__glow" aria-hidden="true"></span>
           <svg class="closing__cross" aria-hidden="true"><use href="#i-cross"/></svg>
           <p class="closing__message" data-bind="closing.message"></p>
           <p class="closing__name" id="closing-name" data-bind="child.name">Балша</p>
