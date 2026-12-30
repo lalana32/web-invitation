@@ -15,10 +15,10 @@
 
   /** Srpski oblici množine: [1, 2–4, 5+] */
   var FORMS = {
-    days: ["dan", "dana", "dana"],
-    hours: ["sat", "sata", "sati"],
-    minutes: ["minut", "minuta", "minuta"],
-    seconds: ["sekunda", "sekunde", "sekundi"],
+    days: ["дан", "дана", "дана"],
+    hours: ["сат", "сата", "сати"],
+    minutes: ["минут", "минута", "минута"],
+    seconds: ["секунда", "секунде", "секунди"],
   };
 
   function plural(n, forms) {
@@ -102,8 +102,8 @@
 
       root.setAttribute(
         "aria-label",
-        "Još " + parts.days + " " + plural(parts.days, FORMS.days) + ", " +
-          parts.hours + " " + plural(parts.hours, FORMS.hours) + " i " +
+        "Још " + parts.days + " " + plural(parts.days, FORMS.days) + ", " +
+          parts.hours + " " + plural(parts.hours, FORMS.hours) + " и " +
           parts.minutes + " " + plural(parts.minutes, FORMS.minutes)
       );
       return true;

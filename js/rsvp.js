@@ -130,7 +130,7 @@
       var name = nameInput.value.trim().replace(/\s+/g, " ");
 
       if (name.length < 2) {
-        setError(nameInput, "Molimo upišite ime i prezime.");
+        setError(nameInput, "Молимо упишите име и презиме.");
         errors.push(nameInput);
       } else {
         setError(nameInput, "");
@@ -138,7 +138,7 @@
 
       var attending = attendingValue();
       if (!attending) {
-        setError(attendingInputs[0], "Molimo označite da li dolazite.");
+        setError(attendingInputs[0], "Молимо означите да ли долазите.");
         errors.push(attendingInputs[0]);
       } else {
         setError(attendingInputs[0], "");
@@ -148,7 +148,7 @@
       if (attending !== "no") {
         var raw = Number(guestsInput.value);
         if (!Number.isInteger(raw) || raw < 1 || raw > max) {
-          setError(guestsInput, "Upišite broj od 1 do " + max + ".");
+          setError(guestsInput, "Упишите број од 1 до " + max + ".");
           errors.push(guestsInput);
         } else {
           setError(guestsInput, "");
@@ -171,7 +171,7 @@
 
     function setSubmitting(on) {
       submitBtn.disabled = on;
-      submitText.textContent = on ? "Šaljem…" : submitLabel;
+      submitText.textContent = on ? "Шаљем…" : submitLabel;
       form.setAttribute("aria-busy", on ? "true" : "false");
     }
 
@@ -182,22 +182,22 @@
       var firstName = data.name.split(" ")[0];
 
       if (data.attending) {
-        title.textContent = "Hvala, " + firstName + "!";
+        title.textContent = "Хвала, " + firstName + "!";
         text.textContent = data.guests > 1
-          ? "Radujemo se što ćemo vas (" + data.guests + " " +
-            Invite.Countdown.plural(data.guests, ["osoba", "osobe", "osoba"]) +
-            ") vidjeti na našem slavlju."
-          : "Radujemo se što ćemo vas vidjeti na našem slavlju.";
+          ? "Радујемо се што ћемо вас (" + data.guests + " " +
+            Invite.Countdown.plural(data.guests, ["особа", "особе", "особа"]) +
+            ") видјети на нашем слављу."
+          : "Радујемо се што ћемо вас видјети на нашем слављу.";
       } else {
-        title.textContent = "Hvala, " + firstName + ".";
-        text.textContent = "Žao nam je što nećete moći doći — mislićemo na vas tog dana.";
+        title.textContent = "Хвала, " + firstName + ".";
+        text.textContent = "Жао нам је што нећете моћи доћи — мислићемо на вас тог дана.";
       }
 
       // Iskreno: u demo režimu odgovor nije nigdje sačuvan.
       if (!result.persisted) {
         note.textContent =
-          "Napomena: ova verzija pozivnice još nema povezan sistem za prijem odgovora, " +
-          "pa vaš odgovor nije poslan. Molimo javite se roditeljima i lično.";
+          "Напомена: ова верзија позивнице још нема повезан систем за пријем одговора, " +
+          "па ваш одговор није послан. Молимо јавите се родитељима и лично.";
         note.hidden = false;
       } else {
         note.hidden = true;
@@ -274,7 +274,7 @@
         .catch(function (err) {
           console.warn("[RSVP]", err);
           formError.textContent =
-            "Odgovor trenutno nije moguće poslati. Pokušajte ponovo za koji trenutak.";
+            "Одговор тренутно није могуће послати. Покушајте поново за који тренутак.";
           formError.hidden = false;
         })
         .then(function () {

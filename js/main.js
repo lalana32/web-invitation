@@ -15,9 +15,9 @@
 
   /* ---------------- Datumi (srpski, ijekavica) ---------------- */
 
-  var WEEKDAYS = ["nedjelja", "ponedjeljak", "utorak", "srijeda", "četvrtak", "petak", "subota"];
-  var MONTHS_GEN = ["januara", "februara", "marta", "aprila", "maja", "juna",
-    "jula", "avgusta", "septembra", "oktobra", "novembra", "decembra"];
+  var WEEKDAYS = ["недјеља", "понедјељак", "уторак", "сриједа", "четвртак", "петак", "субота"];
+  var MONTHS_GEN = ["јануара", "фебруара", "марта", "априла", "маја", "јуна",
+    "јула", "августа", "септембра", "октобра", "новембра", "децембра"];
 
   /**
    * Datum se čita direktno iz ISO teksta (lokalni datum događaja),
@@ -122,14 +122,14 @@
         a.target = "_blank";
         a.rel = "noopener noreferrer";
         a.appendChild(icon("pin", ""));
-        a.appendChild(document.createTextNode("Otvori mapu"));
-        var sr = el("span", "visually-hidden", " (" + item.place + ", otvara se u novom prozoru)");
+        a.appendChild(document.createTextNode("Отвори мапу"));
+        var sr = el("span", "visually-hidden", " (" + item.place + ", отвара се у новом прозору)");
         a.appendChild(sr);
         li.appendChild(a);
       } else {
         var pending = el("p", "event__map event__map--pending");
         pending.appendChild(icon("pin", ""));
-        pending.appendChild(document.createTextNode("Mapa uskoro"));
+        pending.appendChild(document.createTextNode("Мапа ускоро"));
         li.appendChild(pending);
       }
 
@@ -164,7 +164,7 @@
 
     var deadline = document.querySelector("[data-rsvp-deadline]");
     if (deadline && config.rsvp && config.rsvp.deadline) {
-      deadline.textContent = "Molimo vas da nam odgovorite do " + config.rsvp.deadline + ".";
+      deadline.textContent = "Молимо вас да нам одговорите до " + config.rsvp.deadline + ".";
     }
 
     document.querySelectorAll("[data-draft-badge]").forEach(function (b) {

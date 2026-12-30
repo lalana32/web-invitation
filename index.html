@@ -1,17 +1,26 @@
 <!DOCTYPE html>
-<html lang="sr-Latn">
+<html lang="sr-Cyrl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Pozivnica · Prvi rođendan i krštenje</title>
-  <meta name="description" content="Pozivnica za prvi rođendan i krštenje — program, odbrojavanje i potvrda dolaska.">
+  <title>Позивница · Први рођендан и крштење</title>
+  <meta name="description" content="Позивница за први рођендан и крштење — мјесто, вријеме и потврда доласка.">
   <!-- Privatna pozivnica: ne indeksirati u pretraživačima. -->
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#FBF8F2">
   <meta name="color-scheme" content="light">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Pozivnica · Prvi rođendan i krštenje">
-  <meta property="og:description" content="Sa radošću vas pozivamo na prvi rođendan i krštenje.">
+  <meta property="og:title" content="Позивница · Први рођендан и крштење">
+  <meta property="og:description" content="Са радошћу вас позивамо на први рођендан и крштење.">
+  <meta property="og:url" content="https://web-invitationn.vercel.app/">
+  <meta property="og:locale" content="sr_RS">
+  <!-- Slika za pregled linka; mora biti apsolutni URL. Izvor: tools/og-card.html -->
+  <meta property="og:image" content="https://web-invitationn.vercel.app/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Илустрована позивница: лук са небом и облацима, натпис Први рођендан и крштење, 20. фебруар 2027.">
+  <meta name="twitter:card" content="summary_large_image">
   <script>document.documentElement.classList.add("js");</script>
   <link rel="icon" href="assets/illustrations/favicon.svg" type="image/svg+xml">
 
@@ -21,7 +30,7 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#program">Preskoči na program</a>
+  <a class="skip-link" href="#program">Прескочи на детаље</a>
 
   <!-- ===== SVG ornamenti (jedan izvor, višekratna upotreba) ===== -->
   <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
@@ -68,7 +77,7 @@
       </div>
 
       <div class="card">
-        <p class="eyebrow load" style="--d:0" data-bind="hero.intro">Sa radošću vas pozivamo</p>
+        <p class="eyebrow load" style="--d:0" data-bind="hero.intro">Са радошћу вас позивамо</p>
 
         <div class="arch load" style="--d:1">
           <div class="arch__window" aria-hidden="true">
@@ -82,8 +91,8 @@
           </div>
 
           <div class="arch__body">
-            <p class="occasion" data-bind="hero.occasion">na prvi rođendan i krštenje</p>
-            <h1 class="hero__name" id="hero-name" data-bind="child.nameGenitive">Balše Lalovića</h1>
+            <p class="occasion" data-bind="hero.occasion">на први рођендан и крштење</p>
+            <h1 class="hero__name" id="hero-name" data-bind="child.nameGenitive">Балше Лаловића</h1>
 
             <div class="divider" aria-hidden="true">
               <svg class="divider__sprig"><use href="#i-sprig"/></svg>
@@ -101,7 +110,7 @@
         <p class="hero__message load" style="--d:2" data-bind="hero.message"></p>
 
         <a class="btn btn--ghost load" style="--d:3" href="#odbrojavanje">
-          <span data-bind="hero.cta">Pogledajte detalje</span>
+          <span data-bind="hero.cta">Погледајте детаље</span>
           <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg>
         </a>
       </div>
@@ -116,24 +125,24 @@
       </div>
 
       <div class="container">
-        <h2 class="section-title reveal" id="countdown-title" data-bind="countdown.title">Do velikog dana</h2>
+        <h2 class="section-title reveal" id="countdown-title" data-bind="countdown.title">До великог дана</h2>
 
         <div class="timer reveal" style="--d:1" role="timer" aria-live="off" data-countdown>
           <div class="timer__unit">
             <span class="timer__value" data-unit="days">00</span>
-            <span class="timer__label" data-label="days">dana</span>
+            <span class="timer__label" data-label="days">дана</span>
           </div>
           <div class="timer__unit">
             <span class="timer__value" data-unit="hours">00</span>
-            <span class="timer__label" data-label="hours">sati</span>
+            <span class="timer__label" data-label="hours">сати</span>
           </div>
           <div class="timer__unit">
             <span class="timer__value" data-unit="minutes">00</span>
-            <span class="timer__label" data-label="minutes">minuta</span>
+            <span class="timer__label" data-label="minutes">минута</span>
           </div>
           <div class="timer__unit">
             <span class="timer__value" data-unit="seconds">00</span>
-            <span class="timer__label" data-label="seconds">sekundi</span>
+            <span class="timer__label" data-label="seconds">секунди</span>
           </div>
         </div>
         <p class="timer__done" data-countdown-done hidden></p>
@@ -148,8 +157,8 @@
     <section class="programme section" id="program" aria-labelledby="programme-title">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">Pridružite nam se</p>
-          <h2 class="section-title" id="programme-title">Gdje i kada</h2>
+          <p class="eyebrow">Придружите нам се</p>
+          <h2 class="section-title" id="programme-title">Гдје и када</h2>
         </header>
 
         <ol class="timeline" data-programme>
@@ -164,13 +173,13 @@
         <div class="reply reveal">
           <header class="section-head">
             <svg class="reply__star" aria-hidden="true"><use href="#i-sparkle"/></svg>
-            <h2 class="section-title" id="rsvp-title" data-bind="rsvp.title">Potvrda dolaska</h2>
+            <h2 class="section-title" id="rsvp-title" data-bind="rsvp.title">Потврда доласка</h2>
             <p class="section-lead" data-rsvp-deadline></p>
           </header>
 
           <form class="form" id="rsvp-form" novalidate>
             <div class="field">
-              <label class="field__label" for="rsvp-name">Ime i prezime</label>
+              <label class="field__label" for="rsvp-name">Име и презиме</label>
               <input class="field__input" id="rsvp-name" name="name" type="text"
                      autocomplete="name" maxlength="80" required
                      aria-describedby="rsvp-name-error">
@@ -178,60 +187,60 @@
             </div>
 
             <fieldset class="field field--choice">
-              <legend class="field__label">Da li dolazite?</legend>
+              <legend class="field__label">Да ли долазите?</legend>
               <div class="choice" role="radiogroup" aria-describedby="rsvp-attending-error">
                 <label class="choice__option">
                   <input type="radio" name="attending" value="yes" required>
                   <span class="choice__face">
                     <svg class="choice__icon" aria-hidden="true"><use href="#i-sparkle"/></svg>
-                    Dolazim
+                    Долазим
                   </span>
                 </label>
                 <label class="choice__option">
                   <input type="radio" name="attending" value="no">
-                  <span class="choice__face">Ne mogu doći</span>
+                  <span class="choice__face">Не могу доћи</span>
                 </label>
               </div>
               <p class="field__error" id="rsvp-attending-error" aria-live="polite"></p>
             </fieldset>
 
             <div class="field field--guests" data-guests-field>
-              <label class="field__label" for="rsvp-guests">Broj osoba <span class="field__hint">(uključujući vas)</span></label>
+              <label class="field__label" for="rsvp-guests">Број особа <span class="field__hint">(укључујући вас)</span></label>
               <div class="stepper">
-                <button type="button" class="stepper__btn" data-step="-1" aria-label="Smanji broj osoba">&minus;</button>
+                <button type="button" class="stepper__btn" data-step="-1" aria-label="Смањи број особа">&minus;</button>
                 <input class="stepper__input" id="rsvp-guests" name="guests" type="number"
                        inputmode="numeric" min="1" max="10" value="1"
                        aria-describedby="rsvp-guests-error">
-                <button type="button" class="stepper__btn" data-step="1" aria-label="Povećaj broj osoba">+</button>
+                <button type="button" class="stepper__btn" data-step="1" aria-label="Повећај број особа">+</button>
               </div>
               <p class="field__error" id="rsvp-guests-error" aria-live="polite"></p>
             </div>
 
             <div class="field">
-              <label class="field__label" for="rsvp-message">Poruka <span class="field__hint">(nije obavezno)</span></label>
+              <label class="field__label" for="rsvp-message">Порука <span class="field__hint">(није обавезно)</span></label>
               <textarea class="field__input field__input--area" id="rsvp-message" name="message"
                         rows="3" maxlength="500"></textarea>
             </div>
 
             <!-- Zamka za spam botove; ljudi je ne vide. -->
             <div class="hp" aria-hidden="true">
-              <label for="rsvp-company">Ne popunjavati</label>
+              <label for="rsvp-company">Не попуњавати</label>
               <input id="rsvp-company" name="company" type="text" tabindex="-1" autocomplete="off">
             </div>
 
             <p class="form__error" data-form-error role="alert" hidden></p>
 
             <button class="btn btn--solid form__submit" type="submit">
-              <span class="btn__text">Pošalji odgovor</span>
+              <span class="btn__text">Пошаљи одговор</span>
             </button>
           </form>
 
           <div class="success" data-rsvp-success hidden tabindex="-1">
             <svg class="success__star" aria-hidden="true"><use href="#i-sparkle"/></svg>
-            <h3 class="success__title" data-success-title>Hvala vam!</h3>
+            <h3 class="success__title" data-success-title>Хвала вам!</h3>
             <p class="success__text" data-success-text></p>
             <p class="success__note" data-success-note hidden></p>
-            <button type="button" class="link-btn" data-rsvp-edit>Izmijeni odgovor</button>
+            <button type="button" class="link-btn" data-rsvp-edit>Измијени одговор</button>
           </div>
         </div>
       </div>
@@ -251,7 +260,7 @@
         <div class="closing__arch reveal">
           <svg class="closing__cross" aria-hidden="true"><use href="#i-cross"/></svg>
           <p class="closing__message" data-bind="closing.message"></p>
-          <p class="closing__name" id="closing-name" data-bind="child.name">Balša</p>
+          <p class="closing__name" id="closing-name" data-bind="child.name">Балша</p>
           <div class="divider divider--small" aria-hidden="true">
             <svg class="divider__sprig"><use href="#i-sprig"/></svg>
             <svg class="divider__star"><use href="#i-sparkle"/></svg>
@@ -265,10 +274,10 @@
   </main>
 
   <footer class="footer">
-    <p>S ljubavlju, <span data-bind="parents"></span></p>
+    <p>С љубављу, <span data-bind="parents"></span></p>
   </footer>
 
-  <p class="draft-badge" data-draft-badge hidden>Nacrt · probni podaci</p>
+  <p class="draft-badge" data-draft-badge hidden>Нацрт · пробни подаци</p>
 
   <script src="js/config.js" defer></script>
   <script src="js/countdown.js" defer></script>
