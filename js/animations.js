@@ -330,8 +330,8 @@
         sparkle: sparkle,
         x: Math.random() * w,
         y: -20 - Math.random() * 40,
-        delay: i * 140 + Math.random() * 400,
-        vy: 26 + Math.random() * 42,          // px/s
+        delay: i * 35 + Math.random() * 150,
+        vy: 110 + Math.random() * 90,         // px/s
         sway: 10 + Math.random() * 22,
         phase: Math.random() * Math.PI * 2,
         freq: 0.6 + Math.random() * 0.9,
@@ -368,7 +368,7 @@
         p.y += p.vy * dt;
         p.rot += p.vr * dt;
         var x = p.x + Math.sin(p.t * p.freq + p.phase) * p.sway;
-        var fade = clamp(Math.min(p.t / 0.6, (h - p.y) / (h * 0.25)), 0, 1);
+        var fade = clamp(Math.min(p.t / 0.25, (h - p.y) / (h * 0.25)), 0, 1);
 
         ctx.save();
         ctx.globalAlpha = fade * (p.sparkle ? 0.95 : 0.75);
@@ -400,7 +400,7 @@
       for (var i = 0; i < COUNT; i++) parts.push(make(i));
       last = performance.now();
       requestAnimationFrame(tick);
-    }, { threshold: 0.35 });
+    }, { threshold: 0.12 });
     io.observe(section);
   }
 
