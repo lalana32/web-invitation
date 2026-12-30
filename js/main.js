@@ -146,6 +146,7 @@
 
     bindText({
       hero: config.hero,
+      intro: config.intro,
       child: config.child,
       countdown: config.countdown,
       closing: config.closing,
@@ -161,10 +162,6 @@
     var dateEl = document.querySelector("[data-datetime]");
     if (dateEl && date.iso) dateEl.setAttribute("datetime", date.iso);
 
-    document.querySelectorAll("[data-draft-badge]").forEach(function (b) {
-      b.hidden = !config.draft;
-    });
-
     renderProgramme(document.querySelector("[data-programme]"), config.programme);
 
     if (Invite.Countdown) {
@@ -179,6 +176,11 @@
         },
         animate: !(Invite.Animations && Invite.Animations.prefersReducedMotion()),
       });
+    }
+
+    // Uvod (koverta) prije animacija — one čekaju da se pozivnica otvori
+    if (Invite.Envelope) {
+      Invite.Envelope.init({ initial: config.child && config.child.name });
     }
 
     // Animacije na kraju, kada je sav sadržaj (i program) u DOM-u

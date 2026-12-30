@@ -10,12 +10,6 @@
  * ============================================================
  */
 window.INVITE_CONFIG = {
-  /**
-   * Dok je `true`, na dnu ekrana stoji mala oznaka „Нацрт“,
-   * da se zna da podaci još nisu konačni. Prije slanja: false.
-   */
-  draft: true,
-
   child: {
     /** Ime u osnovnom obliku — završna strana. */
     name: "Балша",
@@ -44,6 +38,16 @@ window.INVITE_CONFIG = {
     message:
       "Прије годину дана у наше животе стигла је једна мала звијезда. Сада желимо да њен први рођендан и свето крштење прославимо с онима које волимо.",
     cta: "Погледајте детаље",
+  },
+
+  /** Uvod sa kovertom (prikazuje se jednom po sesiji). */
+  intro: {
+    lead: "За вас имамо једну посебну позивницу",
+    open: "Отвори позивницу",
+    skip: "Прескочи",
+    replay: "Поново отвори позивницу",
+    /** Natpis na kartici koja izlazi iz koverte. */
+    cardOccasion: "први рођендан и крштење",
   },
 
   countdown: {

@@ -51,16 +51,26 @@
       });
     };
     // Sačekaj fontove (najviše ~1.2 s) da naslov ne „skoči“ tokom animacije
-    if (document.fonts && document.fonts.ready) {
-      var done = false;
-      var once = function () {
-        if (!done) { done = true; go(); }
-      };
-      document.fonts.ready.then(once);
-      setTimeout(once, 1200);
-    } else {
-      go();
-    }
+    var start = function () {
+      if (document.fonts && document.fonts.ready) {
+        var done = false;
+        var once = function () {
+          if (!done) { done = true; go(); }
+        };
+        document.fonts.ready.then(once);
+        setTimeout(once, 1200);
+      } else {
+        go();
+      }
+    };
+
+    // Uvod sa kovertom (js/envelope.js): naslovna se animira tek kad se otvori
+    document.addEventListener("invite:intro-start", function () {
+      root.classList.remove("is-loaded");
+    });
+    document.addEventListener("invite:intro-done", start);
+
+    if (!root.classList.contains("intro-active")) start();
   }
 
   /** Glatko skrolovanje za interne linkove + fokus na cilj (pristupačnost). */
