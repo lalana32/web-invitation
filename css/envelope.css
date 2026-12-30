@@ -39,7 +39,7 @@ html.intro-active .intro {
   align-items: center;
   justify-content: center;
   padding:
-    calc(3.5rem + env(safe-area-inset-top))
+    calc(2rem + env(safe-area-inset-top))
     var(--gutter)
     calc(2rem + env(safe-area-inset-bottom));
   overflow: hidden;
@@ -131,32 +131,6 @@ html.intro-active .intro {
 .intro__cta:hover .intro__cta-star { color: var(--gold-soft); transform: rotate(45deg); }
 .intro__cta:active { transform: scale(.98); }
 
-.intro__skip {
-  position: absolute;
-  top: calc(.6rem + env(safe-area-inset-top));
-  right: calc(.6rem + env(safe-area-inset-right));
-  min-height: 2.75rem;
-  padding: .5rem .85rem;
-  background: none;
-  border: 0;
-  font-family: var(--sans);
-  font-size: .64rem;
-  font-weight: 500;
-  letter-spacing: .22em;
-  text-transform: uppercase;
-  color: var(--ink-soft);
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-  transition: color .3s var(--ease), opacity .3s var(--ease);
-}
-.intro__skip span {
-  background-image: linear-gradient(var(--gold), var(--gold));
-  background-size: 100% 1px;
-  background-position: 0 100%;
-  background-repeat: no-repeat;
-  padding-bottom: .2rem;
-}
-.intro__skip:hover { color: var(--ink); }
 
 /* Dugme „Поново отвори позивницу“ u podnožju */
 .intro-replay {
@@ -342,7 +316,6 @@ html.intro-active .intro {
 html.intro-active .intro__head { animation: intro-rise 1s var(--ease) .1s backwards; }
 html.intro-active .intro__env  { animation: intro-rise 1.2s var(--ease) .25s backwards; }
 html.intro-active .intro__cta  { animation: intro-rise 1s var(--ease) .55s backwards; }
-html.intro-active .intro__skip { animation: intro-fade 1s var(--ease) 1s backwards; }
 
 @keyframes intro-rise {
   from { opacity: 0; transform: translateY(14px); }
@@ -446,7 +419,6 @@ html.intro-active .intro__skip { animation: intro-fade 1s var(--ease) 1s backwar
 
 /* ---------- Prelaz u stranicu ---------- */
 .intro.is-morphing .env__card-inner { opacity: 0; }
-.intro.is-morphing .intro__skip { opacity: 0; pointer-events: none; }
 
 .intro.is-leaving { opacity: 0; pointer-events: none; }
 
@@ -465,7 +437,7 @@ html.intro-active .intro__skip { animation: intro-fade 1s var(--ease) 1s backwar
   html.intro-active .intro {
     --env-w: max(12rem, min(60vw, 22rem, calc((100vh - 12rem) * 1.45)));
     --env-w: max(12rem, min(60vw, 22rem, calc((100svh - 12rem) * 1.45)));
-    padding-top: calc(2.5rem + env(safe-area-inset-top));
+    padding-top: calc(1rem + env(safe-area-inset-top));
     padding-bottom: calc(1rem + env(safe-area-inset-bottom));
   }
   .intro__stage { gap: 1rem; }
@@ -479,7 +451,6 @@ html.intro-active .intro__skip { animation: intro-fade 1s var(--ease) 1s backwar
     --env-w: max(13rem, min(70vw, 26rem, calc((100vh - 18rem) * 1.45)));
     --env-w: max(13rem, min(70vw, 26rem, calc((100svh - 18rem) * 1.45)));
   }
-  .intro__skip { top: 1.25rem; right: 1.5rem; }
   .env__card::before { inset: 7px; }
   .env__card.is-morphing {
     box-shadow: 0 1px 2px rgba(46, 58, 72, .05), 0 30px 60px -30px rgba(46, 58, 72, .25);

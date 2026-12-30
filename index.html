@@ -19,15 +19,15 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Илустрована позивница: лук са небом и облацима, натпис Први рођендан и крштење, 28. фебруар 2027.">
+  <meta property="og:image:alt" content="Затворена коверта са воштаним печатом и натписом: За вас имамо једну посебну позивницу.">
   <meta name="twitter:card" content="summary_large_image">
   <script>
     (function (root) {
       root.classList.add("js");
-      // Uvod sa kovertom: jednom po sesiji i ne za direktne linkove (#program …)
+      // Uvod sa kovertom: pozivnica se vidi tek kad se koverta otvori (jednom po sesiji)
       var opened = false;
       try { opened = sessionStorage.getItem("invite.opened") === "1"; } catch (e) {}
-      if (opened || location.hash) return;
+      if (opened) return;
       root.classList.add("intro-active");
       // Osigurač: ako skripta uvoda ne proradi, stranica ne smije ostati zaključana
       window.addEventListener("load", function () {
@@ -279,10 +279,6 @@
         </symbol>
       </defs>
     </svg>
-
-    <button class="intro__skip" type="button" data-intro-skip>
-      <span data-bind="intro.skip">Прескочи</span>
-    </button>
 
     <div class="intro__stage">
       <div class="intro__head">

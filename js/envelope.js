@@ -7,7 +7,7 @@
  *   - izvučenu karticu (FLIP) dovodi u centar, pa je pretvara u
  *     karticu naslovne strane (.hero .card),
  *   - pamti u sessionStorage da je pozivnica otvorena,
- *   - nudi „Прескочи“ i „Поново отвори позивницу“.
+ *   - nudi „Поново отвори позивницу“ (preskakanja nema — koverta se mora otvoriti).
  *
  * Događaji na document-u (sluša ih js/animations.js):
  *   invite:intro-start — uvod je ponovo prikazan
@@ -203,7 +203,7 @@
     }, TIMING.contentFade);
   }
 
-  /** Otkriva stranicu. Koristi se i za „Прескочи“. */
+  /** Otkriva stranicu. */
   function finish() {
     if (state === "leaving" || state === "done") return;
     clearTimers();
@@ -249,11 +249,6 @@
     els.cta.focus({ preventScroll: true });
   }
 
-  function skip() {
-    if (state === "leaving" || state === "done") return;
-    finish();
-  }
-
   /* ---------------- Inicijalizacija ---------------- */
 
   function setSealLetter(name) {
@@ -280,7 +275,6 @@
       els.card = els.root.querySelector("[data-intro-card]");
       els.pocket = els.root.querySelector("[data-intro-pocket]");
       els.cta = els.root.querySelector("[data-intro-open]");
-      els.skip = els.root.querySelector("[data-intro-skip]");
       els.envelope = els.root.querySelector("[data-intro-envelope]");
       els.heroCard = document.querySelector(opts.heroCard || ".hero .card");
       els.heading = document.getElementById("hero-name");
@@ -290,10 +284,6 @@
 
       els.cta.addEventListener("click", open);
       els.envelope.addEventListener("click", open);
-      els.skip.addEventListener("click", skip);
-      document.addEventListener("keydown", function (e) {
-        if ((e.key === "Escape" || e.key === "Esc") && root.classList.contains(ACTIVE_CLASS)) skip();
-      });
 
       if (els.replay) {
         els.replay.hidden = false;

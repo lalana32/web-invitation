@@ -44,7 +44,6 @@ window.INVITE_CONFIG = {
   intro: {
     lead: "За вас имамо једну посебну позивницу",
     open: "Отвори позивницу",
-    skip: "Прескочи",
     replay: "Поново отвори позивницу",
     /** Natpis na kartici koja izlazi iz koverte. */
     cardOccasion: "први рођендан и крштење",
